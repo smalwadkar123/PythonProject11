@@ -1,4 +1,5 @@
-# Ex1: Local, class, global variable with non-static method
+# Ex1: Local, class, global variable with non-
+# static method
 
 num1=10
 
