@@ -1,0 +1,50 @@
+#Object Orieted Principle(OOPs) in python
+from typing import ClassVar
+
+#Structure Oriented PL-->>> To run any code; no need to create class and Object
+#Object oriented PL-->> To run any code; need to create a class aon Object
+
+#C- Structure oriented PL
+#C++- Object oriented PL
+#JAVA- Object oriented PL
+
+#Python-- Structure and Object Oriented PL
+# Till now we have not create any class and object still able to run our code; Because python supports structure oriented
+# PL and Object oriented PL
+#
+# When any language is object oriented then its supports OOP's concept as well
+#
+# Types of object oriented concepts:-
+
+# Class
+# Object
+# Inheritance
+# Polymorphism
+# Encapsulation
+# Data Abstraction
+
+
+# Class & Objects
+#
+#
+# Class:-->>
+#
+# Class is defination block which contains methods, class variables, instance variables, Constructor etc
+# class is collection of variable and methods
+
+# Objects:-->>
+#
+# Object is instance/cppy of class
+# Class is a logical entity & Object is a physical entity
+
+
+# Differnce between Function and Method
+# If we create function directly in python file is called general function
+# If we create function in class; these are called Method
+
+SELF: Self parameter is ref to current instance/object of class & use to access variable that belongs to the class
+It must provided extra parameter
+
+# Types of Method in Class
+# Instance Method (We can call only through object of class)
+# Static method (We can directly call using claass)

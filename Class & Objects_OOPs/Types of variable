@@ -1,0 +1,23 @@
+Types of variable:
+
+1: Local Variable:--
+
+The variable which is declared inside the method /function which is called local variable.
+Scope of local variable remains only within function/block.
+
+2: Global variable:-
+
+The variable which is declared outside class / function which is called Global variable.
+Scope of global variable remains throught the python file.
+
+3: class variable:-
+
+The variable which is declared inside class & outside a method which is called class variable.
+A class variable is variable that is shared by all objects of class.
+
+
+Self Parameter:
+
+self parameter is ref to the current instance/ object of the class & use to access the variable that belongs to the class
+
+It must provided extra parameter inside method declaration
